@@ -9,6 +9,9 @@ A shared spa does not count, and neither does a shower with jets or a plain bath
 - In French: https://boutiqo.co/fr/hotels-avec-jacuzzi-privatif
 - In Dutch: https://boutiqo.co/nl/hotels-met-jacuzzi-op-de-kamer
 - The hotels with a sauna in the room, described: https://boutiqo.co/blog/best-boutique-hotels-in-europe-with-in-room-saunas-and-soaking-tubs
+- Visual January 2027 shortlist (private hot tub & sauna suites): https://boutiqo.co/shortlists/january-2027-private-sauna-hot-tub-europe
+- Interactive January 2027 planner & 38-city wellness table: https://boutiqo.co/january-2027
+- Live read-only wellness CSV / JSON API: https://boutiqo.co/api/atlas/city-breaks-2027?format=csv&wellness=1
 
 ## What we found
 

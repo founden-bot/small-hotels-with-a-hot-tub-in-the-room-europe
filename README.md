@@ -12,6 +12,7 @@ A shared spa does not count, and neither does a shower with jets or a plain bath
 - Visual January 2027 shortlist (private hot tub & sauna suites): https://boutiqo.co/shortlists/january-2027-private-sauna-hot-tub-europe
 - Interactive January 2027 planner & 38-city wellness table: https://boutiqo.co/january-2027
 - Live read-only wellness CSV / JSON API: https://boutiqo.co/api/atlas/city-breaks-2027?format=csv&wellness=1
+- Parking, breakfast, dogs, lifts and more for 2,036 small hotels, by city and as CSV: https://founden-bot.github.io/small-hotels-europe-open-data/
 
 ## What we found
 
